@@ -21,6 +21,7 @@
 - [第6回 商品・広告・ブランドが生む意味と欲望](lectures/06-commodity-sign-brand.md) — 「欲しい」は、どこから来るのか
 - [第7回 問題解決とシステム思考](lectures/07-problem-solving-systems.md) — 解くべき問題は最初からそこにあるのか
 - [第8回 人間中心設計とサービスデザイン](lectures/08-human-centered-service-design.md) — デザインが「使う人」と呼ぶのは誰か
+- [第9回 参加型デザインとソーシャルデザイン](lectures/09-participatory-social-design.md) — 使う人や働く人がデザインに加われば、その人たちが決めたことになるのか
 
 全15回の日程とテーマは[授業日程](schedule.md)にあります。レジュメは各回の授業前に公開します。
 
