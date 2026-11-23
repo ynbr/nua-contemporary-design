@@ -47,6 +47,9 @@
 **[Dunne & Raby](https://web.archive.org/web/20261005054548/https://dunneandraby.co.uk/content/projects)**
 : スペキュラティブデザインを提唱した二人のプロジェクト一覧。（第10回）
 
+**[KYOTO Design Lab — Food Shaping the Future](https://www.d-lab.kit.ac.jp/news/2020/food-shaping-the-future/)**
+: 京都工芸繊維大学の KYOTO Design Lab が、大阪ガスのエネルギー技術研究所と取り組んだ「ありうる未来の食」の調査研究（2020年に公開）。毎日の体の状態に合わせた食べ物を、家庭のフード3Dプリンタで出力する暮らしを描きました。展示室を出て、技術を持つ会社と組んだスペキュラティブデザインの例です。使う技術が先に決まっていた点も、あわせて見てください。（第10回）
+
 ## 誰のためのデザインかを問う
 
 **[Design Justice Network](https://designjustice.org/)**
