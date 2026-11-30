@@ -23,6 +23,7 @@
 - [第8回 人間中心設計とサービスデザイン](lectures/08-human-centered-service-design.md) — デザインが「使う人」と呼ぶのは誰か
 - [第9回 参加型デザインとソーシャルデザイン](lectures/09-participatory-social-design.md) — 使う人や働く人がデザインに加われば、その人たちが決めたことになるのか
 - [第10回 スペキュラティブデザインと想像力](lectures/10-speculative-design-imagination.md) — 問題を解かずに未来を描いて見せるデザインは、何をしているのか。その未来は、誰が描いているのか
+- [第11回 包摂・排除・不平等](lectures/11-inclusion-exclusion-inequality.md) — デザインは、誰を支え、誰を外してきたのか。外された人を「含める」ことと、その人が「決める」ことは、どう違うのか
 
 全15回の日程とテーマは[授業日程](schedule.md)にあります。レジュメは各回の授業前に公開します。
 
