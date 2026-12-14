@@ -126,7 +126,7 @@
 **[まほうのだがしや チロル堂](https://tyroldo.com/)**（奈良県生駒市）
 : 18歳以下の子どもだけが回せるカプセル自販機から、店の中で使える「チロル札」が出てくる駄菓子屋。札の額と払った額の差は、店で食事を買う大人の代金の一部が埋めています。2022年度のグッドデザイン大賞。[成り立ちのページ](https://tyroldo.com/about)に、始めた4人のきっかけが書かれています。（第9回）
 
-**[Super Local — Care Collection](https://www.super-local.com/carecollection)**（マラウイ）
+**[Super Local — Care Collection](https://web.archive.org/web/20260521071730/https://www.super-local.com/carecollection)**（マラウイ。公式サイトは閉じたため、Internet Archive の保存版）
 : 輸入品や寄付の医療機器が使われずに残る病院で、医療の専門家や看護師、患者に話を聞き、ベッドや手術台、点滴スタンドを地元の職人と一緒に設計し直したプロジェクト。マラウイの社会的企業サカラメンタ（Sakaramenta）の依頼でした。[紹介動画](https://www.youtube.com/watch?v=drv3sqXdkiA)（約2分）もあります。（第9回）
 
 **[海士町総合振興計画「島の幸福論」](https://studio-l.org/project/159/)**（島根、studio-L）

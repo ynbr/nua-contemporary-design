@@ -25,6 +25,7 @@
 - [第10回 スペキュラティブデザインと想像力](lectures/10-speculative-design-imagination.md) — 問題を解かずに未来を描いて見せるデザインは、何をしているのか。その未来は、誰が描いているのか
 - [第11回 包摂・排除・不平等](lectures/11-inclusion-exclusion-inequality.md) — デザインは、誰を支え、誰を外してきたのか。外された人を「含める」ことと、その人が「決める」ことは、どう違うのか
 - [第12回 トランジションデザインと環境危機](lectures/12-transition-design-environmental-crisis.md) — 安くて便利な暮らしの負担は、誰に回っているのか。それを変えるには、デザインは何を作り直せばよいのか
+- [第13回 脱植民地デザインと多様なデザイン史](lectures/13-decolonizing-design-diverse-histories.md) — デザインは、誰を（何を）世界の住人として数えてきたのか。人間だけを、そして一つの世界だけを前提にしないとき、デザインは何をつくり直すのか。
 
 全15回の日程とテーマは[授業日程](schedule.md)にあります。レジュメは各回の授業前に公開します。
 

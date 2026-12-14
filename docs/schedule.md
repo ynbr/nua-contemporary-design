@@ -18,7 +18,7 @@
 | 10 | 2026-11-24（火） | [スペキュラティブデザインと想像力](lectures/10-speculative-design-imagination.md) |
 | 11 | 2026-12-01（火） | **第4部 単一世界を越えてデザインする** — [デザインが生む包摂・排除・不平等を考える](lectures/11-inclusion-exclusion-inequality.md) |
 | 12 | 2026-12-08（火） | [トランジションデザインと環境危機](lectures/12-transition-design-environmental-crisis.md) |
-| 13 | 2026-12-15（火） | 脱植民地デザインと多様なデザイン史 |
+| 13 | 2026-12-15（火） | [脱植民地デザインと多様なデザイン史](lectures/13-decolonizing-design-diverse-histories.md) |
 | 14 | 2026-12-22（火） | **第5部 AI時代にデザインを問い直す** — AIと技術多様性から進歩や創造を問い直す |
 | 15 | 2027-01-05（火） | これから何をデザインと呼ぶのか |
 
